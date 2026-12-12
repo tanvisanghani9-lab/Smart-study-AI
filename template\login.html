@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | Smart Study AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Smart Study AI</h1>
+
+    <h2>Welcome, {{ name }}!</h2>
+
+    <p>You have successfully logged in.</p>
+
+    <h3>Your Student Dashboard</h3>
+
+    <p>Start your smart learning journey here.</p>
+
+    <a href="{{ url_for('logout') }}">
+        <button type="button">Logout</button>
+    </a>
+
+</div>
+
+</body>
+</html>
